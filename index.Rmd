@@ -335,7 +335,7 @@ The authors would like to acknowledge everyone who has contributed to the books,
 
 The source code for this ebook can be found at this github repository: https://github.com/MonkmanMH/UVic_DAMS302 
 
-This book is written in **Markdown**, using the [**bookdown**](https://bookdown.org/yihui/bookdown/) package, and published to the web at [bookdown.org](https://bookdown.org/).
+This book is written in **Markdown**, using the [**bookdown**](https://bookdown.org/yihui/bookdown/) package, and published to the web at [Connect Cloud by Posit](https://connect.posit.cloud/).
 
 
 ```{r eval=FALSE}
