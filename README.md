@@ -41,7 +41,7 @@ The [capstone projects for DAMS302 get their own repo](https://github.com/Monkma
 ## Course book
 
 The course book (for which this GitHub repo is the source) can be found here:
-https://bookdown.org/martin_monkman/DataAnalyticsCodingFundamentals/
+https://uvic-dams-dams302text.share.connect.posit.cloud/
 
 
 ```
